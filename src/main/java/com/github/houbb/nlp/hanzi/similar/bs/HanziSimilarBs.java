@@ -300,7 +300,8 @@ public final class HanziSimilarBs {
                 .pinyinRate(pinyinRate)
                 .pinyinSimilar(pinyinSimilar)
                 .chaiziRate(chaiziRate)
-                .chaiziSimiar(chaiziSimilar);
+                .chaiziSimiar(chaiziSimilar)
+                .hanziSimilarListData(hanziSimilarListData);
 
         return context;
     }
